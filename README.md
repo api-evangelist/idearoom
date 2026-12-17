@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-IdeaRoom is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by arthur-ventures) and added to the network as a stub for full-pipeline profiling.
-- https://www.idearoom.com
+IdeaRoom, Inc. provides a comprehensive sales engine for customized products, offering 3D previews, dynamic pricing, and streamlined configuration tools. Founded in 2017, the platform serves industries such as sheds, carports, red iron, and post-frame construction, helping customers shorten sales cycles and increase average sales prices. Backed by Arthur Ventures, IdeaRoom delivers a cloud‑based solution that integrates with sales workflows, supports extensive product catalogs, and enables businesses to sell more and sell better.
+
+**Areas:** Company · Sales · CustomProducts · SaaS · B2B
+
+## IdeaRoom on APIs.io
+
+Everything profiled for IdeaRoom is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/idearoom/](https://apis.io/providers/idearoom/)** — or go straight to one of the APIs or properties below.
+
+### APIs (42)
+
+- [IdeaRoom Buckets API](https://apis.io/apis/idearoom/idearoom-buckets-api/) — The Buckets API from IdeaRoom, for buckets.
+- [IdeaRoom Client API](https://apis.io/apis/idearoom/idearoom-client-api/) — The Client API from IdeaRoom, for client.
+- [IdeaRoom Client Tools API](https://apis.io/apis/idearoom/idearoom-client-tools-api/) — The Client Tools API from IdeaRoom, for client tools.
+- [IdeaRoom Client Data API](https://apis.io/apis/idearoom/idearoom-clientdata-api/) — The ClientData API from IdeaRoom, for clientdata.
+- [IdeaRoom Custom Domains API](https://apis.io/apis/idearoom/idearoom-custom-domains-api/) — The Custom Domains API from IdeaRoom, for custom domains.
+- [IdeaRoom Dealer Setup API](https://apis.io/apis/idearoom/idearoom-dealer-setup-api/) — The Dealer Setup API from IdeaRoom, for dealer setup.
+- [IdeaRoom Dealers API](https://apis.io/apis/idearoom/idearoom-dealers-api/) — The Dealers API from IdeaRoom, for dealers.
+- [IdeaRoom Deals API](https://apis.io/apis/idearoom/idearoom-deals-api/) — The Deals API from IdeaRoom, for deals.
+- [IdeaRoom Design API](https://apis.io/apis/idearoom/idearoom-design-api/) — The Design API from IdeaRoom, for design.
+- [IdeaRoom Documents API](https://apis.io/apis/idearoom/idearoom-documents-api/) — The Documents API from IdeaRoom, for documents.
+- [IdeaRoom Domain API](https://apis.io/apis/idearoom/idearoom-domain-api/) — The Domain API from IdeaRoom, for domain.
+- [IdeaRoom Files API](https://apis.io/apis/idearoom/idearoom-files-api/) — The Files API from IdeaRoom, for files.
+- [IdeaRoom Group API](https://apis.io/apis/idearoom/idearoom-group-api/) — The Group API from IdeaRoom, for group.
+- [IdeaRoom Groups API](https://apis.io/apis/idearoom/idearoom-groups-api/) — The Groups API from IdeaRoom, for groups.
+- [IdeaRoom Integration API](https://apis.io/apis/idearoom/idearoom-integration-api/) — The Integration API from IdeaRoom, for integration.
+- [IdeaRoom Languages API](https://apis.io/apis/idearoom/idearoom-languages-api/) — The Languages API from IdeaRoom, for languages.
+- [IdeaRoom Leads API](https://apis.io/apis/idearoom/idearoom-leads-api/) — The Leads API from IdeaRoom, for leads.
+- [IdeaRoom Materials API](https://apis.io/apis/idearoom/idearoom-materials-api/) — The Materials API from IdeaRoom, for materials.
+- [IdeaRoom Misc API](https://apis.io/apis/idearoom/idearoom-misc-api/) — The Misc API from IdeaRoom, for misc.
+- [IdeaRoom Models API](https://apis.io/apis/idearoom/idearoom-models-api/) — The Models API from IdeaRoom, for models.
+- [IdeaRoom Notification API](https://apis.io/apis/idearoom/idearoom-notification-api/) — The Notification API from IdeaRoom, for notification.
+- [IdeaRoom Old API](https://apis.io/apis/idearoom/idearoom-old-api-api/) — The Old API API from IdeaRoom, for old api.
+- [IdeaRoom Orders API](https://apis.io/apis/idearoom/idearoom-orders-api/) — The Orders API from IdeaRoom, for orders.
+- [IdeaRoom Partner API](https://apis.io/apis/idearoom/idearoom-partner-api/) — The Partner API from IdeaRoom, for partner.
+- [IdeaRoom Pricing API](https://apis.io/apis/idearoom/idearoom-pricing-api/) — The Pricing API from IdeaRoom, for pricing.
+- [IdeaRoom Public API](https://apis.io/apis/idearoom/idearoom-public-api/) — The Public API from IdeaRoom, for public.
+- [IdeaRoom Quotes API](https://apis.io/apis/idearoom/idearoom-quotes-api/) — The Quotes API from IdeaRoom, for quotes.
+- [IdeaRoom S3 API](https://apis.io/apis/idearoom/idearoom-s3-api/) — The S3 API from IdeaRoom, for s3.
+- [IdeaRoom Sale API](https://apis.io/apis/idearoom/idearoom-sale-api/) — The Sale API from IdeaRoom, for sale.
+- [IdeaRoom Sale Workflow API](https://apis.io/apis/idearoom/idearoom-sale-workflow-api/) — The Sale-workflow API from IdeaRoom, for sale-workflow.
+- [IdeaRoom Sales API](https://apis.io/apis/idearoom/idearoom-sales-api/) — The Sales API from IdeaRoom, for sales.
+- [IdeaRoom Salesreps API](https://apis.io/apis/idearoom/idearoom-salesreps-api/) — The Salesreps API from IdeaRoom, for salesreps.
+- [IdeaRoom Search API](https://apis.io/apis/idearoom/idearoom-search-api/) — The search API from IdeaRoom, for search.
+- [IdeaRoom Ses API](https://apis.io/apis/idearoom/idearoom-ses-api/) — The Ses API from IdeaRoom, for ses.
+- [IdeaRoom Settings API](https://apis.io/apis/idearoom/idearoom-settings-api/) — The Settings API from IdeaRoom, for settings.
+- [IdeaRoom Smartbuild API](https://apis.io/apis/idearoom/idearoom-smartbuild-api/) — The Smartbuild API from IdeaRoom, for smartbuild.
+- [IdeaRoom Stages API](https://apis.io/apis/idearoom/idearoom-stages-api/) — The Stages API from IdeaRoom, for stages.
+- [IdeaRoom Subscription Enforcement API](https://apis.io/apis/idearoom/idearoom-subscription-enforcement-api/) — The Subscription Enforcement API from IdeaRoom, for subscription enforcement.
+- [IdeaRoom User API](https://apis.io/apis/idearoom/idearoom-user-api/) — The User API from IdeaRoom, for user.
+- [IdeaRoom Users API](https://apis.io/apis/idearoom/idearoom-users-api/) — The Users API from IdeaRoom, for users.
+- [IdeaRoom Vendor Data API](https://apis.io/apis/idearoom/idearoom-vendordata-api/) — The VendorData API from IdeaRoom, for vendordata.
+- [IdeaRoom Webhooks API](https://apis.io/apis/idearoom/idearoom-webhooks-api/) — The Webhooks API from IdeaRoom, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [IdeaRoom Agentic Access](https://apis.io/agentic-access/idearoom/idearoom-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [IdeaRoom API Rules](https://apis.io/rules/idearoom/idearoom-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [IdeaRoom Domain Security](https://apis.io/security/idearoom/idearoom-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.idearoom.com)
+- [Documentation](https://developer.idearoominc.com/docs/idearoom/0.1.10/)
+- [Getting started](https://help.idearoom.com/en/articles/16978089-getting-started-with-client-tools)
+- [API reference](https://developer.idearoominc.com/docs/idearoom/0.1.10/)
+- [Support](https://www.idearoom.com/support-request)
+- [Terms of service](https://www.idearoom.com/terms-and-conditions?hsLang=en)
+- [Privacy policy](https://www.idearoom.com/privacy-policy)
+- [GitHub](https://github.com/idearoom)
+
+## API Evangelist rating
+
+**Kin Score 40.9** — developing · rubric 0.38.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 38.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 25.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/idearoom/](https://apis.io/providers/idearoom/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for IdeaRoom: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/idearoom/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
